@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+    <link rel="icon" type="image/png" href="a386dfdcb31e103f4215.png" />
+  <script defer src="main.js"></script></head>
+  <body>
+    <div id="main">
+      <img id src="dbb2b6b9541300af5cdd.png" alt="" />
+    </div>
+    <div id="contain"><button id="addTask">+ ADD TASK</button></div>
+    <div id="add-task-panel">
+      <dialog id="dialog-box">
+        <form action="">
+          <h1 class="dialog-heading">Create New Task</h1>
+          <label id="change" for="title">Task:</label>
+          <input type="text" id="title" name="task" />
+          <label id="change" for="date">Due Date:</label>
+          <input type="date" id="date" name="date" />
+          <label id="change" for="discription">Discription:</label>
+          <input type="text" id="discription" name="discription" />
+
+          <label id="change">Priority</label>
+          <div class="priority-group">
+            <input
+              value="High"
+              type="radio"
+              id="high1"
+              name="status"
+              required
+            />
+            <label for="high1">High</label>
+
+            <input
+              value="Moderate"
+              type="radio"
+              id="moderate2"
+              name="status"
+              required
+            />
+            <label for="moderate2">Moderate</label>
+
+            <input
+              value="Less"
+              type="radio"
+              id="less3"
+              name="status"
+              required
+            />
+            <label for="less3">Less</label>
+          </div>
+
+          <button id="submit" type="submit">Submit</button>
+          <button id="close" type="button">Cancel</button>
+        </form>
+      </dialog>
+    </div>
+    <div id="container"><div class="task-container"></div></div>
+  </body>
+</html>
